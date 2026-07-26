@@ -1,4 +1,4 @@
-**Live demo:** https://bundle-builder-yourname.vercel.app
+**Live demo:** [https://bundle-builder-jitesh.vercel.app](https://bundle-builder-jitesh.vercel.app/)
 # Bundle Builder
 
 A two-column security system configurator built as a React prototype. The left side walks you through four steps of product selection; the right side updates live as you build.
